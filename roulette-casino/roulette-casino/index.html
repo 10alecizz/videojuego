@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casino Verdelago · Ruleta</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Casino Admiral</h1>
+  <p>Llega a 1.500 fichas antes de arruinarte. El casino cobra alquiler cada 5 tiradas.</p>
+</header>
+<main>
+  <section>
+    <div class="stats">
+      <div><b id="chips">0</b><span>Fichas</span></div>
+      <div><b id="spins">0</b><span>Tiradas</span></div>
+      <div><b id="rent">0</b><span>Próx. alquiler</span></div>
+    </div>
+    <canvas id="wheel" width="360" height="360" aria-label="Ruleta"></canvas>
+    <p id="message" role="status" aria-live="polite"></p>
+    <div id="history" aria-label="Últimos números"></div>
+  </section>
+  <section>
+    <h2>Valor de ficha</h2>
+    <div class="row" id="chipSelector"></div>
+    <h2>Apuestas simples</h2>
+    <div class="row" id="outsideBets"></div>
+    <h2>Pleno (paga 35 a 1)</h2>
+    <div class="grid" id="numberGrid"></div>
+    <div class="row actions">
+      <button id="spin">Girar la ruleta</button>
+      <button id="clear">Retirar apuestas</button>
+    </div>
+    <p id="betInfo" class="muted"></p>
+  </section>
+</main>
+<div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
+<script src="js/config.js"></script>
+<script src="js/BetType.js"></script>
+<script src="js/Player.js"></script>
+<script src="js/RouletteWheel.js"></script>
+<script src="js/DialogueManager.js"></script>
+<script src="js/UIManager.js"></script>
+<script src="js/Game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
